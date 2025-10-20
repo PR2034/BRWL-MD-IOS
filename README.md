@@ -21,6 +21,9 @@ Hooks critical game functions (e.g., UI elements, chat, memory reads)
 Watches for live script reloads from /Documents/updated/script.js
 The w.dylib acts as the Frida injector/loader that loads and executes script.js inside the Brawl Stars process.
 
+
+code copy Nulls script insipration 
+
 🔧 Features Implemented
 ✅ License spoofing: Returns a fake valid license with "ntextreme" feature flag
 ✅ UI manipulation: Modifies in-game UI (e.g., chat button visibility)
